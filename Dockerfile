@@ -1,4 +1,4 @@
-FROM curlimages/curl:8.23.0 AS downloader
+FROM curlimages/curl:8.24.0 AS downloader
 
 ARG RELEASE_VERSION
 
